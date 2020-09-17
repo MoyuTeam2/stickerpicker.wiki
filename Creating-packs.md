@@ -4,9 +4,7 @@ utility scripts you can use to import and create sticker packs.
 To get started, install the dependencies for using the commands:
 
 0. Make sure you have Python 3.6 or higher.
-1. Clone the repo
-   * If you're using the GitHub pages instructions, clone your own fork: `git clone git@github.com:username/stickerpicker.git`
-   * Otherwise, clone the main repo: `git clone https://github.com/maunium/stickerpicker.git`
+1. Clone the repo (`git clone https://github.com/maunium/stickerpicker.git`)
 2. (Optional) Set up a virtual environment.
    1. Create with `virtualenv -p python3 .venv`
    2. Activate with `source .venv/bin/activate`
