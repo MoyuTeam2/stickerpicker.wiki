@@ -13,7 +13,7 @@
                "name": "Stickerpicker",
                "data": {}
            },
-           "sender": "@you:picker.url",
+           "sender": "@you:matrix.server.name",
            "state_key": "stickerpicker",
            "type": "m.widget",
            "id": "stickerpicker"
