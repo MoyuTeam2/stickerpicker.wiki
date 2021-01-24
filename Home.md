@@ -1,4 +1,4 @@
-Welcome to the maunium-stickerpicker wiki!
+Welcome to the maunium-stickerpicker wiki! See the table of contents for getting started with the sticker picker. If you prefer video tutorials, [Brodie Robertson](https://www.youtube.com/c/BrodieRobertson) has made a great video on setting up the picker and creating some packs: https://youtu.be/Yz3H6KJTEI0
 
 ## Discussion
 Matrix room: [`#stickerpicker:maunium.net`](https://matrix.to/#/#stickerpicker:maunium.net)
