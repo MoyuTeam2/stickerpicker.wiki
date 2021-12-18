@@ -6,19 +6,22 @@
 
    ```json
    {
-       "stickerpicker": {
-           "content": {
-               "type": "m.stickerpicker",
-               "url": "https://your.sticker.picker.url/?theme=$theme",
-               "name": "Stickerpicker",
-               "data": {}
-           },
-           "sender": "@you:matrix.server.name",
-           "state_key": "stickerpicker",
-           "type": "m.widget",
-           "id": "stickerpicker"
-       }
-   }
+  "type": "m.widgets",
+  "content": {
+    "stickerpicker": {
+      "content": {
+        "type": "m.stickerpicker",
+        "url": "https://demonwarext.github.io/stickerpicker/web/?theme=$theme",
+        "name": "Stickerpicker",
+        "data": {}
+      },
+      "sender": "@you:matrix.server.name",
+      "state_key": "stickerpicker",
+      "type": "m.widget",
+      "id": "stickerpicker"
+    }
+  }
+}
    ```
 
     If you do not yet have a `m.widgets` event, simply create it with that content.
